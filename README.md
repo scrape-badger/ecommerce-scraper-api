@@ -24,20 +24,21 @@ Each repository has runnable Python, Node.js and cURL examples, real output samp
 
 | Repository | What you get | Endpoints | Credits from |
 |---|---|---|---|
-| [Amazon Scraper API](https://github.com/scrape-badger/amazon-scraper-api) | Products, search, offers, reviews, bestsellers, deals and sellers on 20 marketplaces | 14 | 2 |
-| [eBay Scraper API](https://github.com/scrape-badger/ebay-scraper) | Active and sold listings, item details, reviews and sellers on 18 marketplaces | 12 | 2 |
-| [Walmart Scraper API](https://github.com/scrape-badger/walmart-scraper) | Search, product pages, prices, reviews, sellers, deals and stores on walmart.com | 10 | 1 |
-| [Etsy Scraper API](https://github.com/scrape-badger/etsy-scraper) | Search, listings, shops, reviews, categories and suggestions | 8 | 10 |
-| [AliExpress Scraper API](https://github.com/scrape-badger/aliexpress-scraper) | Search, products, SKU prices, reviews, stores and categories | 8 | 5 |
-| [Target Scraper API](https://github.com/scrape-badger/target-scraper) | Search, products, prices, reviews, Q&A, store stock and stores on target.com | 11 | 5 |
-| [Best Buy Scraper API](https://github.com/scrape-badger/best-buy-scraper) | Search, products, specs, prices, reviews, Q&A, deals and pickup on bestbuy.com | 10 | 5 |
-| [ASOS Scraper API](https://github.com/scrape-badger/asos-scraper) | Search, products, stock and prices per size, categories and filters on 11 storefronts | 7 | 3 |
-| [Vinted Scraper API](https://github.com/scrape-badger/vinted-scraper) | Search by text or photo, items, sellers, brands and reference data on 27 markets | 11 | 1 |
-| [Depop Scraper API](https://github.com/scrape-badger/depop-scraper) | Second-hand fashion search, product details and seller shops in 10 markets | 5 | 10 |
-| [Wallapop Scraper API](https://github.com/scrape-badger/wallapop-scraper) | Second-hand listings, items, sellers and reviews in Spain, Italy and Portugal | 10 | 2 |
-| [Leboncoin Scraper API](https://github.com/scrape-badger/leboncoin-scraper) | French classified ads, ad details, similar ads and sellers, by region or city | 10 | 3 |
-| [Gumtree Scraper API](https://github.com/scrape-badger/gumtree-scraper) | Classifieds search, listings, vehicle specs and seller listings in the UK, Australia and South Africa | 9 | 2 |
-| [AutoScout24 Scraper API](https://github.com/scrape-badger/autoscout24-scraper) | Car search, full vehicle specs, equipment and dealer details in 8 European markets | 4 | 2 |
+| [Amazon Scraper API](https://github.com/scrape-badger/amazon-scraper-api) | Products, search, offers, reviews, bestsellers, deals and sellers on 20 marketplaces | 14 |  |
+| [eBay Scraper API](https://github.com/scrape-badger/ebay-scraper) | Active and sold listings, item details, reviews and sellers on 18 marketplaces | 12 |  |
+| [Walmart Scraper API](https://github.com/scrape-badger/walmart-scraper) | Search, product pages, prices, reviews, sellers, deals and stores on walmart.com | 10 |  |
+| [Etsy Scraper API](https://github.com/scrape-badger/etsy-scraper) | Search, listings, shops, reviews, categories and suggestions | 8 |  |
+| [AliExpress Scraper API](https://github.com/scrape-badger/aliexpress-scraper) | Search, products, SKU prices, reviews, stores and categories | 8 |  |
+| [Target Scraper API](https://github.com/scrape-badger/target-scraper) | Search, products, prices, reviews, Q&A, store stock and stores on target.com | 11 |  |
+| [Best Buy Scraper API](https://github.com/scrape-badger/best-buy-scraper) | Search, products, specs, prices, reviews, Q&A, deals and pickup on bestbuy.com | 10 |  |
+| [ASOS Scraper API](https://github.com/scrape-badger/asos-scraper) | Search, products, stock and prices per size, categories and filters on 11 storefronts | 7 |  |
+| [Vinted Scraper API](https://github.com/scrape-badger/vinted-scraper) | Search by text or photo, items, sellers, brands and reference data on 27 markets | 11 |  |
+| [Depop Scraper API](https://github.com/scrape-badger/depop-scraper) | Second-hand fashion search, product details and seller shops in 10 markets | 5 |  |
+| [Wallapop Scraper API](https://github.com/scrape-badger/wallapop-scraper) | Second-hand listings, items, sellers and reviews in Spain, Italy and Portugal | 10 |  |
+| [Leboncoin Scraper API](https://github.com/scrape-badger/leboncoin-scraper) | French classified ads, ad details, similar ads and sellers, by region or city | 10 |  |
+| [Gumtree Scraper API](https://github.com/scrape-badger/gumtree-scraper) | Classifieds search, listings, vehicle specs and seller listings in the UK, Australia and South Africa | 9 |  |
+| [AutoScout24 Scraper API](https://github.com/scrape-badger/autoscout24-scraper) | Car search, full vehicle specs, equipment and dealer details in 8 European markets | 4 |  |
+| [Allegro Scraper API](https://github.com/scrape-badger/allegro-scraper) | Compare Allegro prices, sellers and product reviews | 12 | 2 |
 
 All of them use the same API key, the same base URL (`https://scrapebadger.com`) and the same credit balance.
 
